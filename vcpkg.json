@@ -1,0 +1,12 @@
+{
+    "dependencies": [
+        "opengl",
+        "glfw3",
+        {
+            "name": "glad",
+            "features": [
+                "gl-api-45"
+            ]
+        }
+    ]
+}
