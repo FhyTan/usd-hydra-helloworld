@@ -2,6 +2,8 @@
 
 A minimal demonstration project showcasing how to render USD files using OpenUSD's Hydra rendering engine. This project provides two example implementations using different UI frameworks: GLFW and Qt6.
 
+![image](image.png)
+
 ## Overview
 
 This is a "hello world" level demo that demonstrates the simplest way to:
