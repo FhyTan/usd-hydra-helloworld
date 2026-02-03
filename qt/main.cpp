@@ -1,7 +1,4 @@
 #include <qapplication.h>
-#include <qcolorspace.h>
-#include <qcoreapplication.h>
-#include <qnamespace.h>
 #include <qsurfaceformat.h>
 
 #include "StageViewWindow.h"
@@ -15,12 +12,11 @@ int main(int argc, char *argv[]) {
     fmt.setDepthBufferSize(24);
     fmt.setSamples(8);
     fmt.setOption(QSurfaceFormat::DebugContext);
-    fmt.setRenderableType(QSurfaceFormat::OpenGL);
     QSurfaceFormat::setDefaultFormat(fmt);
 
-    StageViewWindow widget;
-    widget.resize(800, 600);
-    widget.show();
+    StageViewWindow window;
+    window.resize(800, 600);
+    window.show();
 
     return app.exec();
 }
